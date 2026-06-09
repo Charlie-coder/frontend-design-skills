@@ -28,6 +28,17 @@ design taste, UI quality, and design-system generation for coding agents
 - [dominikmartn/hue](https://github.com/dominikmartn/hue) - Learns any brand and
   turns it into a complete design system.
 
+## Icons
+
+- [better-auth/better-icons](https://github.com/better-auth/better-icons) - Skill
+  and MCP server for searching and retrieving icons.
+
+## Motion & animation
+
+- [199-biotechnologies/motion-dev-animations-skill](https://github.com/199-biotechnologies/motion-dev-animations-skill)
+  - Claude Code skill for Motion.dev: 120fps web animations, spring physics,
+  scroll effects, and gesture interactions.
+
 ## Notes
 
 These are taste / judgment-oriented skills. They encode senior-designer
